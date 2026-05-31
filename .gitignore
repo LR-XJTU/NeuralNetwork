@@ -1,0 +1,14 @@
+# 数据文件
+*.dat
+
+# 编译产物
+*.exe
+*.o
+
+# 环境配置
+.env
+.claude/
+
+# IDE
+.vscode/
+.idea/
